@@ -1,0 +1,14 @@
+{
+    "clangd.fallbackFlags": [
+        "--std=gnu89",
+        "-m32",
+        "-D_forceinline=inline",
+        "-D_asm=__asm__",
+        "-I${workspaceFolder}/include",
+        "-I${workspaceFolder}/include/asm",
+        "-I${workspaceFolder}/include/linux",
+        "-I${workspaceFolder}/kernel/blk_drv",
+        "-I${workspaceFolder}/kernel/chr_drv"
+    ],
+    "editor.formatOnSave": false
+}
